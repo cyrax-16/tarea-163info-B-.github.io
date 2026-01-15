@@ -1,0 +1,97 @@
+body {
+      font-family: system-ui, -apple-system, BlinkMacOSystemFont, 'Segoe UI', Roboto, sans-serif;
+      color: #f0f4f8;
+      line-height: 1.6;
+      min-height: 100vh;
+      background: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.65)),
+                  url('https://thumbs.dreamstime.com/b/energetic-children-participating-various-gym-activities-like-climbing-running-gymnastics-402695539.jpg') center/cover no-repeat fixed;
+      /* Otras opciones de fondo que puedes probar: */
+      /* url('https://thumbs.dreamstime.com/b/kids-running-track-stadium-illustration-183117284.jpg') */
+      /* url('https://thumbs.dreamstime.com/b/basketball-sports-blue-background-vector-design-generative-ai-dynamic-featuring-swooshes-ideal-leagues-team-banners-424620923.jpg') */
+      /* url('https://media.istockphoto.com/id/466335022/photo/space-hopper-challenge.jpg') */
+    }
+
+    /* Menú */
+    nav {
+      background: rgba(30, 58, 138, 0.85);
+      backdrop-filter: blur(8px);
+      position: fixed;
+      width: 100%;
+      top: 0;
+      z-index: 1000;
+      padding: 1rem 5%;
+      transition: background 0.4s;
+    }
+
+    nav.scrolled {
+      background: rgba(30, 58, 138, 0.95);
+    }
+
+    .nav-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 1.6rem;
+      font-weight: bold;
+      color: #60a5fa;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2.5rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: rgb(0, 0, 0);
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    .nav-links a:hover {
+      color: #93c5fd;
+    }
+
+    /* Contenido principal */
+    main {
+      max-width: 1100px;
+      margin: 140px auto 60px;
+      padding: 0 20px;
+    }
+    
+    h1 {
+      color: #000000;
+      text-align: center;
+      margin-bottom: 0.8em;
+    }
+    
+    h2 {
+      color: #2c5282;
+      border-bottom: 2px solid #4299e1;
+      padding-bottom: 0.4em;
+    }
+    
+      p {
+      color: #000000;
+      text-align: center;
+      margin-bottom: 0.8em;
+    }
+    .benefit-card {
+      background: rgb(0, 0, 0);
+      border-radius: 10px;
+      padding: 1.4rem;
+      margin: 1.2rem 0;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.08);
+      border-left: 5px solid #4299e1;
+    }
+    
+    .highlight {
+      color: #2b6cb0;
+      font-weight: bold;
+    }
